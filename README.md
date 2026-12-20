@@ -4,7 +4,7 @@ Bu Ethem ve Rodin tarafından geliştirilen, 2026 maarif model kapsamlı 9. 10. 
 # Dependicididi
 Öncelikle kodun çalışması için gerekli kütüphaneleri pip install ile indirmeniz lazım. Gerekli olan malukatlar requirements.txt'de bulunuyor.
 
-# Python kurulumu
+# Python kurulumu 
 Python'ı kurmak için işletim sisteminize göre aşağıdaki komutları kullanabilirsiniz.
 
 ## Arch için:
